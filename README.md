@@ -2,6 +2,10 @@
 
 # Laravel Go Klaviyo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-klaviyo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-klaviyo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-klaviyo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-klaviyo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-klaviyo?style=flat-square)](LICENSE.md)
+
 [Klaviyo](https://developers.klaviyo.com/en/reference/api_overview) API client for [Laravel for Go](https://go.laravel.com): profiles, lists and list membership, events, campaigns, flows, metrics, segments and templates (JSON:API, revisioned).
 
 Go port of [jeffersongoncalves/laravel-klaviyo](https://github.com/jeffersongoncalves/laravel-klaviyo).
